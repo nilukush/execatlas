@@ -1,102 +1,107 @@
 {
   "bySourceQuality": {
     "greenhouse": {
-      "kept": 231,
-      "exclusive": 222,
+      "kept": 238,
+      "exclusive": 229,
       "visaKnown": 52,
-      "salaryStated": 116,
+      "salaryStated": 120,
       "medianPostedAgeDays": 55
     },
     "workable": {
-      "kept": 178,
-      "exclusive": 165,
+      "kept": 188,
+      "exclusive": 175,
       "visaKnown": 2,
-      "salaryStated": 15,
-      "medianPostedAgeDays": 44
+      "salaryStated": 16,
+      "medianPostedAgeDays": 40
     },
     "arbeitnow": {
-      "kept": 31,
-      "exclusive": 31,
-      "visaKnown": 22,
-      "salaryStated": 1,
-      "medianPostedAgeDays": 0
+      "kept": 47,
+      "exclusive": 46,
+      "visaKnown": 39,
+      "salaryStated": 3,
+      "medianPostedAgeDays": 2
     },
     "jobicy": {
-      "kept": 22,
-      "exclusive": 21,
+      "kept": 21,
+      "exclusive": 20,
       "visaKnown": 2,
-      "salaryStated": 17,
-      "medianPostedAgeDays": 4
+      "salaryStated": 18,
+      "medianPostedAgeDays": 5
     },
     "lever": {
       "kept": 6,
       "exclusive": 6,
       "visaKnown": 0,
       "salaryStated": 0,
-      "medianPostedAgeDays": 81
+      "medianPostedAgeDays": 82
     },
     "ashby": {
-      "kept": 14,
-      "exclusive": 14,
+      "kept": 11,
+      "exclusive": 11,
       "visaKnown": 5,
-      "salaryStated": 5,
-      "medianPostedAgeDays": 23
+      "salaryStated": 3,
+      "medianPostedAgeDays": 25
     },
     "himalayas": {
-      "kept": 366,
-      "exclusive": 361,
-      "visaKnown": 37,
-      "salaryStated": 176,
-      "medianPostedAgeDays": 10
+      "kept": 370,
+      "exclusive": 364,
+      "visaKnown": 38,
+      "salaryStated": 178,
+      "medianPostedAgeDays": 12
     },
     "adzuna": {
-      "kept": 503,
-      "exclusive": 503,
+      "kept": 526,
+      "exclusive": 526,
       "visaKnown": 3,
-      "salaryStated": 8,
-      "medianPostedAgeDays": 27
+      "salaryStated": 11,
+      "medianPostedAgeDays": 26
     }
   },
-  "generatedAt": "2026-11-30T13:50:20.344Z",
-  "total": 1351,
+  "generatedAt": "2026-12-01T21:15:51.181Z",
+  "total": 1407,
   "bySource": {
-    "greenhouse": 231,
-    "workable": 178,
-    "arbeitnow": 31,
-    "jobicy": 22,
+    "greenhouse": 238,
+    "workable": 188,
+    "arbeitnow": 47,
+    "jobicy": 21,
     "lever": 6,
-    "ashby": 14,
-    "himalayas": 366,
-    "adzuna": 503
+    "ashby": 11,
+    "himalayas": 370,
+    "adzuna": 526
   },
   "byRegion": {
-    "india": 97,
-    "north-america": 616,
-    "europe": 443,
-    "southeast-asia": 150,
-    "middle-east": 23,
-    "remote": 17,
+    "europe": 473,
+    "north-america": 633,
+    "india": 96,
+    "southeast-asia": 161,
+    "middle-east": 24,
+    "remote": 15,
     "north-africa": 5
   },
   "byVisa": {
-    "unknown": 1228,
-    "yes": 33,
-    "no": 90
+    "no": 92,
+    "unknown": 1266,
+    "yes": 49
   },
   "countries": 39,
   "carried": {
-    "total": 7,
-    "bySource": {
-      "adzuna": 7
-    }
+    "total": 0,
+    "bySource": {}
   },
   "failedFeeds": [
     {
-      "source": "adzuna",
-      "unit": "de/vp engineering",
-      "status": 503,
-      "transient": true,
-      "message": "HTTP 503 for https://api.adzuna.com/v1/api/jobs/de/search/1"
+      "source": "greenhouse",
+      "unit": "udemy",
+      "status": 404,
+      "transient": false,
+      "message": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs"
+    },
+    {
+      "source": "ashby",
+      "unit": "cursor",
+      "status": 404,
+      "transient": false,
+      "message": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/cursor"
     }
   ]
 }
