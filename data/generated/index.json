@@ -1,7 +1,1542 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-03T02:28:28.317Z",
+  "generatedAt": "2026-12-04T04:25:11.437Z",
   "jobs": [
+    {
+      "id": "aveva-vp-solutions-engineering-e7502d",
+      "title": "VP, Solutions Engineering",
+      "company": "AVEVA",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T04:02:34.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.co.uk"
+    },
+    {
+      "id": "citigroup-python-software-engineer-vp-68cd06",
+      "title": "Python Software Engineer (VP)",
+      "company": "Citigroup",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T04:01:56.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.co.uk"
+    },
+    {
+      "id": "crowdstrike-vice-president-business-technology-engin-67e3df",
+      "title": "Vice President, Business Technology Engineering",
+      "company": "Crowdstrike",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/95gzgg20hqvtq04pae5z2598mdmo",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 15,
+      "salaryMin": 325000,
+      "salaryMax": 375000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-04T03:06:45.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "magicschool-head-of-engineering-5e8846",
+      "title": "Head of Engineering",
+      "company": "MagicSchool",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/i5gqrqvflmc3016q9zseldc9wtet",
+      "seniority": "head",
+      "domain": "engineering",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 200000,
+      "salaryMax": 260000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-04T03:01:37.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "true-vet-solutions-director-of-information-technology-1ef73d",
+      "title": "Director of Information Technology",
+      "company": "True Vet Solutions",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/hqfsljbdbe8pbtr5qd9o4c4fnr3m",
+      "seniority": "director",
+      "domain": "technology",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 160000,
+      "salaryMax": 190000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-04T01:57:52.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "wabtec-product-line-engineering-director-f7fc3f",
+      "title": "Product Line Engineering Director",
+      "company": "Wabtec",
+      "seniority": "director",
+      "domain": "engineering-product",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T01:55:16.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.co.uk"
+    },
+    {
+      "id": "mediquant-director-information-technology-fb3749",
+      "title": "Director, Information Technology",
+      "company": "MediQuant",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/o3c0o4e3v68vsw29osef123432sa",
+      "seniority": "director",
+      "domain": "technology",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "no",
+      "visaBasis": "posting",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 10,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T01:40:58.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "everway-vp-product-94b6f8",
+      "title": "VP, Product",
+      "company": "Everway",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/44x0eg9iufyk2fw67ekccyhxe16k",
+      "seniority": "vp",
+      "domain": "product",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United Kingdom"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 5,
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T00:57:30.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "corcepttherapeutics-associate-director-europe-business-analy-8aed3d",
+      "title": "Associate Director, Europe Business Analytics & Insights",
+      "company": "Corcepttherapeutics",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "experienceMin": 8,
+      "salaryMin": 63500,
+      "salaryMax": 84700,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T00:55:20.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "ocbc-associate-vp-fullstack-engineering-ocbc-fbca9a",
+      "title": "Associate VP (Fullstack Engineering) - OCBC",
+      "company": "OCBC",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "SG",
+      "countryName": "Singapore",
+      "region": "southeast-asia",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 200000,
+      "salaryMax": 350000,
+      "salaryCurrency": "SGD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T00:36:31.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.sg"
+    },
+    {
+      "id": "ocbc-assistant-vp-engineering-ocbc-4aafb3",
+      "title": "Assistant VP (Engineering) - OCBC",
+      "company": "OCBC",
+      "seniority": "avp",
+      "domain": "engineering",
+      "countryIso2": "SG",
+      "countryName": "Singapore",
+      "region": "southeast-asia",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 200000,
+      "salaryMax": 350000,
+      "salaryCurrency": "SGD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T00:36:24.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.sg"
+    },
+    {
+      "id": "deckers-brands-director-quality-engineering-7cbb6a",
+      "title": "Director, Quality Engineering",
+      "company": "Deckers Brands",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/7t7mwrjllye6f7lvyl7h6k83fab1",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 154700,
+      "salaryMax": 208800,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-04T00:27:05.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "faro-ai-inc-head-of-product-9f52ac",
+      "title": "Head of Product",
+      "company": "Faro AI Inc.",
+      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/449053/logo",
+      "seniority": "head",
+      "domain": "product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-04T00:15:56.157Z",
+      "source": "workable",
+      "sources": [
+        "workable"
+      ]
+    },
+    {
+      "id": "barclays-vp-software-development-engineer-in-test-d702c5",
+      "title": "VP, Software Development Engineer in Test (SDET)",
+      "company": "Barclays",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "IN",
+      "countryName": "India",
+      "region": "india",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 5000000,
+      "salaryMax": 15000000,
+      "salaryCurrency": "INR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T22:34:52.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.in"
+    },
+    {
+      "id": "jefferies-financial-group-vp-python-microservices-engineer-equity--2e77e9",
+      "title": "VP - Python Microservices Engineer - Equity Tech",
+      "company": "Jefferies Financial Group",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "IN",
+      "countryName": "India",
+      "region": "india",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 5000000,
+      "salaryMax": 15000000,
+      "salaryCurrency": "INR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T22:26:49.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.in"
+    },
+    {
+      "id": "cp-engineers-vice-president-water-resources-engineeri-7e4369",
+      "title": "Vice President, Water Resources Engineering",
+      "company": "CP Engineers",
+      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/543082/logo",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 225000,
+      "salaryMax": 250000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T22:18:57.695Z",
+      "source": "workable",
+      "sources": [
+        "workable"
+      ]
+    },
+    {
+      "id": "conde-nast-director-engineering-7e0542",
+      "title": "Director, Engineering",
+      "company": "Condé Nast",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "IN",
+      "countryName": "India",
+      "region": "india",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 5000000,
+      "salaryMax": 15000000,
+      "salaryCurrency": "INR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T22:13:58.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.in"
+    },
+    {
+      "id": "mashreq-assistant-vice-president-technology-data-2ea36e",
+      "title": "Assistant Vice President - Technology- Data Engineer",
+      "company": "Mashreq",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/ojn0r57y5l9z11iqx1sjr7ge6ryz",
+      "seniority": "avp",
+      "domain": "technology",
+      "countryIso2": "IN",
+      "countryName": "India",
+      "region": "india",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "India"
+      ],
+      "workMode": "hybrid",
+      "roleType": "full-time",
+      "experienceMin": 13,
+      "salaryMin": 5000000,
+      "salaryMax": 15000000,
+      "salaryCurrency": "INR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T22:10:58.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "fleek-head-of-data-b56416",
+      "title": "Head of Data",
+      "company": "Fleek",
+      "seniority": "head",
+      "domain": "data",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 120000,
+      "salaryMax": 150000,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T21:40:12.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "neuraum-ventures-gmbh-head-of-product-all-genders-79c3c6",
+      "title": "Head of Product (all genders)",
+      "company": "Neuraum Ventures GmbH",
+      "seniority": "head",
+      "domain": "product",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "permanent",
+      "experienceMin": 8,
+      "salaryMin": 63500,
+      "salaryMax": 84700,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T19:17:40.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "sphera-director-engineering-072d5b",
+      "title": "Director, Engineering",
+      "company": "Sphera",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "PL",
+      "countryName": "Poland",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 240000,
+      "salaryMax": 438000,
+      "salaryCurrency": "PLN",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T18:22:17.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.pl"
+    },
+    {
+      "id": "ims-legal-strategies-director-of-product-management-b8f537",
+      "title": "Director of Product Management",
+      "company": "IMS Legal Strategies",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/qupchuw7vr4175puzw8ir10mj3vp",
+      "seniority": "director",
+      "domain": "product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "hybrid",
+      "roleType": "full-time",
+      "experienceMin": 10,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T16:55:11.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "krisvconsulting-services-pte-ltd-vice-president-data-governance-126862",
+      "title": "Vice President – Data Governance",
+      "company": "Krisvconsulting Services Pte Ltd",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/zm9850h6ebh8i0kndes18xu2jqfq",
+      "seniority": "vp",
+      "domain": "data",
+      "countryIso2": "MY",
+      "countryName": "Malaysia",
+      "region": "southeast-asia",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "Malaysia"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 10,
+      "salaryMin": 304800,
+      "salaryMax": 304800,
+      "salaryCurrency": "MYR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T16:53:54.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "tasq-staffing-solutions-vice-president-data-engineering-0cf69b",
+      "title": "Vice President, Data Engineering",
+      "company": "TASQ Staffing Solutions",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/65yx9gfw8eib1cs26lw9p4dfhizp",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 12,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T16:50:21.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "kate-worthington-director-of-data-b4bb65",
+      "title": "Director Of Data",
+      "company": "Kate Worthington",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/ln12sqeyo5qeugotus8jynq7rajw",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "TH",
+      "countryName": "Thailand",
+      "region": "southeast-asia",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "Thailand"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 10,
+      "salaryMin": 1200000,
+      "salaryMax": 1800000,
+      "salaryCurrency": "THB",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T16:49:52.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "thehivecareers-head-of-engineering-insurance-investment-03a14d",
+      "title": "Head of Engineering — Insurance & Investments",
+      "company": "TheHiveCareers",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/cj85pdd0870xaq5xdxhby508bzul",
+      "seniority": "head",
+      "domain": "engineering",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 18,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T16:49:34.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "cotiviti-director-product-management-4eb7b5",
+      "title": "Director Product Management",
+      "company": "Cotiviti",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/trgadbn304p1z5k3mse5mdsd6avg",
+      "seniority": "director",
+      "domain": "product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": null,
+      "experienceMin": 10,
+      "salaryMin": 165000,
+      "salaryMax": 215000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T16:49:18.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "faro-ai-inc-director-product-management-e2fd7f",
+      "title": "Director, Product Management",
+      "company": "Faro AI Inc.",
+      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/449053/logo",
+      "seniority": "director",
+      "domain": "product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T15:09:35.177Z",
+      "source": "workable",
+      "sources": [
+        "workable"
+      ]
+    },
+    {
+      "id": "mongodb-senior-director-product-analytics-1b750b",
+      "title": "Senior Director, Product Analytics",
+      "company": "MongoDB",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "IE",
+      "countryName": "Ireland",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": null,
+      "salaryMin": 180000,
+      "salaryMax": 300000,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T14:07:38-05:00",
+      "source": "greenhouse",
+      "sources": [
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "mongodb-senior-director-product-analytics-d6bce4",
+      "title": "Senior Director, Product Analytics",
+      "company": "MongoDB",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": null,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T14:07:36-05:00",
+      "source": "greenhouse",
+      "sources": [
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "gmp-technologies-pte-ltd-java-engineering-director-lead-scalable--61b1ec",
+      "title": "Java Engineering Director: Lead Scalable Web/Mobile",
+      "company": "GMP Technologies  Pte Ltd",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "SG",
+      "countryName": "Singapore",
+      "region": "southeast-asia",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 200000,
+      "salaryMax": 350000,
+      "salaryCurrency": "SGD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T13:51:12.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.sg"
+    },
+    {
+      "id": "civilgrid-civic-data-partnerships-lead-director-5af5c6",
+      "title": "Civic Data Partnerships Lead/Director",
+      "company": "CivilGrid",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 121597,
+      "salaryMax": 193545,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T13:44:19+00:00",
+      "source": "jobicy",
+      "sources": [
+        "jobicy"
+      ]
+    },
+    {
+      "id": "bayada-home-health-care-director-product-management-9ab565",
+      "title": "Director, Product Management",
+      "company": "BAYADA Home Health Care",
+      "seniority": "director",
+      "domain": "product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 125923,
+      "salaryMax": 239600,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T13:11:02+00:00",
+      "source": "jobicy",
+      "sources": [
+        "jobicy"
+      ]
+    },
+    {
+      "id": "gr8-tech-director-of-engineering-d0cc8c",
+      "title": "Director of Engineering",
+      "company": "Gr8 Tech",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "ES",
+      "countryName": "Spain",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 41575,
+      "salaryMax": 41575,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T13:08:03.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.es"
+    },
+    {
+      "id": "canonical-managed-posts-director-talent-analytics-53df5b",
+      "title": "Director, Talent Analytics",
+      "company": "Canonical_Managed_Posts",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": null,
+      "experienceMin": 7,
+      "salaryMin": 68400,
+      "salaryMax": 83500,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T12:55:22.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "canonical-managed-posts-director-talent-analytics-ab0ef5",
+      "title": "Director, Talent Analytics",
+      "company": "Canonical_Managed_Posts",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": null,
+      "experienceMin": 7,
+      "salaryMin": 95000,
+      "salaryMax": 180000,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T12:55:22.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "canonical-managed-posts-director-talent-analytics-cd27c2",
+      "title": "Director, Talent Analytics",
+      "company": "Canonical_Managed_Posts",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": null,
+      "experienceMin": 7,
+      "salaryMin": 63500,
+      "salaryMax": 84700,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T12:55:22.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "canonical-managed-posts-director-talent-analytics-e24881",
+      "title": "Director, Talent Analytics",
+      "company": "Canonical_Managed_Posts",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": null,
+      "experienceMin": 7,
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T12:55:22.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "alignerr-data-acquisition-director-039b5f",
+      "title": "Data Acquisition Director",
+      "company": "Alignerr",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/mci6540r2pdpc27n8lwjxbtxcrms",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "Brazil",
+        "Germany",
+        "India",
+        "United Kingdom",
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "freelance",
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T12:11:21.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "walmart-internal-senior-director-technology-operations-757469",
+      "title": "Senior Director, Technology Operations",
+      "company": "Walmart - Internal",
+      "seniority": "director",
+      "domain": "technology",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 7,
+      "salaryMin": 130000,
+      "salaryMax": 260000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T12:09:35.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "arise-app-chief-technology-officer-mobile-app-m-f--b6fb1d",
+      "title": "Chief Technology Officer (Mobile app, M/F/D)",
+      "company": "Arise App",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/wu6v7a76bsz6t1vgdd6rgkz13ip6",
+      "seniority": "cto",
+      "domain": "technology",
+      "countryIso2": "RO",
+      "countryName": "Romania",
+      "region": "europe",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "Romania"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 111012,
+      "salaryMax": 505848,
+      "salaryCurrency": "RON",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T12:03:41.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "nimble-gravity-director-data-ai-bef20c",
+      "title": "Director Data & AI",
+      "company": "Nimble Gravity",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/rnxgg2trokm0i7kd6n97gtx8zsgy",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "no",
+      "visaBasis": "posting",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T10:37:19.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "6sense-insights-inc-vp-product-management-1b3aa2",
+      "title": "VP, Product Management",
+      "company": "6sense Insights, Inc.",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/a9g8a5llt4mj9vpt32x3csy4mrnp",
+      "seniority": "vp",
+      "domain": "product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 236250,
+      "salaryMax": 346500,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T10:36:46.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "qiddiya-investment-company-director-enterprise-asset-management-sys-eb44fe",
+      "title": "Director - Enterprise Asset Management Systems & Asset Data. SN7",
+      "company": "Qiddiya Investment Company",
+      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/663803/logo",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "SA",
+      "countryName": "Saudi Arabia",
+      "region": "middle-east",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "contract",
+      "postedAt": "2026-12-03T08:57:20.683Z",
+      "source": "workable",
+      "sources": [
+        "workable"
+      ]
+    },
+    {
+      "id": "amadeus-fire-ag-director-software-engineering-it-m-w-d-f-6173d2",
+      "title": "Director Software Engineering & IT (m/w/d) Finanzbranche",
+      "company": "Amadeus Fire AG",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 63500,
+      "salaryMax": 84700,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T08:49:18.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.de"
+    },
+    {
+      "id": "alixpartners-technology-media-and-telecommunications--87220e",
+      "title": "Technology, Media and Telecommunications (TMT) - Senior Vice President",
+      "company": "AlixPartners",
+      "seniority": "vp",
+      "domain": "technology",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "hybrid",
+      "roleType": "full-time",
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T08:14:29-05:00",
+      "source": "greenhouse",
+      "sources": [
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "hyatt-engineering-director-d16025",
+      "title": "Engineering Director",
+      "company": "Hyatt",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "ES",
+      "countryName": "Spain",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 41575,
+      "salaryMax": 41575,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T08:11:09.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.es"
+    },
+    {
+      "id": "wppmedia-svp-data-solutions-uk-2b2212",
+      "title": "SVP, Data Solutions, UK",
+      "company": "wppmedia",
+      "seniority": "vp",
+      "domain": "data",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "unknown",
+      "workMode": "hybrid",
+      "roleType": null,
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T06:55:22.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "spacexglobal-regional-director-field-engineering-geo--1df0ba",
+      "title": "Regional Director, Field Engineering, Geo Enterprise - Western Europe",
+      "company": "Spacexglobal",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "experienceMin": 3,
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T06:55:20.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "marble-co-founder-cto-home-heating-cooling-82258a",
+      "title": "Co-Founder, CTO, Home Heating & Cooling",
+      "company": "Marble",
+      "seniority": "cto",
+      "domain": "technology",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "yes",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 95000,
+      "salaryMax": 180000,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T06:40:15.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "fastned-interim-head-of-engineering-4fb91c",
+      "title": "Interim Head of Engineering",
+      "company": "Fastned",
+      "seniority": "head",
+      "domain": "engineering",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "region": "europe",
+      "remote": false,
+      "visa": "yes",
+      "visaBasis": "source",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "freelance",
+      "salaryMin": 111400,
+      "salaryMax": 148100,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T06:31:12.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "quantexa-product-director-de4cdb",
+      "title": "Product Director",
+      "company": "Quantexa",
+      "seniority": "director",
+      "domain": "product",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "remote",
+      "roleType": "full-time",
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T03:43:52.000Z",
+      "source": "arbeitnow",
+      "sources": [
+        "arbeitnow"
+      ]
+    },
+    {
+      "id": "startech-com-director-product-development-bce242",
+      "title": "Director, Product Development",
+      "company": "StarTech.com",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/ddx8206r7i1wco1qaq58d9tlxhi6",
+      "seniority": "director",
+      "domain": "engineering-product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "Canada",
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 10,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T03:06:32.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "progenyhealth-llc-vp-director-maternity-services-product-c-508dc7",
+      "title": "VP/Director, Maternity Services Product & Clinical Strategy",
+      "company": "ProgenyHealth LLC",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/e5zoev76wdnhtq3hzpmdwijj7zgn",
+      "seniority": "vp",
+      "domain": "product",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 5,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-03T00:34:04.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "seasalt-cornwall-head-of-data-analytics-7656f7",
+      "title": "Head of Data & Analytics",
+      "company": "Seasalt Cornwall",
+      "seniority": "head",
+      "domain": "data",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": true,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United Kingdom"
+      ],
+      "workMode": "hybrid",
+      "roleType": "full-time",
+      "salaryMin": 95000,
+      "salaryMax": 95000,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-03T00:24:37.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
+    {
+      "id": "accenture-data-architect-associate-director-0dacaf",
+      "title": "Data Architect Associate Director",
+      "company": "Accenture",
+      "companyLogoUrl": "https://cdn-images.himalayas.app/2il7pw0pz79q3orcrnv84jhhhjw2",
+      "seniority": "director",
+      "domain": "data",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": true,
+      "visa": "no",
+      "visaBasis": "posting",
+      "relocation": "unknown",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "workMode": "remote",
+      "roleType": "full-time",
+      "experienceMin": 12,
+      "salaryMin": 138800,
+      "salaryMax": 434000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "stated",
+      "postedAt": "2026-12-02T23:53:25.000Z",
+      "source": "himalayas",
+      "sources": [
+        "himalayas"
+      ]
+    },
     {
       "id": "vicoland-director-product-engineering-ai-in-3-min-89b3f8",
       "title": "Director Product Engineering - AI - In 3 Minuten erfolgreich bewerben",
@@ -338,7 +1873,8 @@
       "countryName": "France",
       "region": "europe",
       "remote": false,
-      "visa": "unknown",
+      "visa": "yes",
+      "visaBasis": "source",
       "relocation": "unknown",
       "workMode": "unspecified",
       "roleType": "permanent",
@@ -630,7 +2166,8 @@
       "countryName": "Netherlands",
       "region": "europe",
       "remote": false,
-      "visa": "unknown",
+      "visa": "yes",
+      "visaBasis": "source",
       "relocation": "unknown",
       "workMode": "remote",
       "roleType": "permanent",
@@ -671,6 +2208,32 @@
       "sources": [
         "workable"
       ]
+    },
+    {
+      "id": "algonquin-resort-lp-director-of-engineering-40417e",
+      "title": "Director of Engineering",
+      "company": "Algonquin Resort LP",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "CA",
+      "countryName": "Canada",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 141500,
+      "salaryMax": 275000,
+      "salaryCurrency": "CAD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-02T08:20:53.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.ca"
     },
     {
       "id": "les-colettes-senior-tech-lead-ai-saas-platform-hands--63563d",
@@ -724,6 +2287,32 @@
       ]
     },
     {
+      "id": "fortinet-regional-vp-systems-engineering-central--1ecdd9",
+      "title": "Regional VP Systems Engineering, Central Canada",
+      "company": "Fortinet",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "CA",
+      "countryName": "Canada",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "hybrid",
+      "roleType": "full-time",
+      "salaryMin": 141500,
+      "salaryMax": 275000,
+      "salaryCurrency": "CAD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-12-02T05:28:48.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.ca"
+    },
+    {
       "id": "ashby-head-of-platform-infrastructure-engineer-65fbce",
       "title": "Head of Platform & Infrastructure Engineering",
       "company": "Ashby",
@@ -758,7 +2347,8 @@
       "countryName": "Netherlands",
       "region": "europe",
       "remote": false,
-      "visa": "unknown",
+      "visa": "yes",
+      "visaBasis": "source",
       "relocation": "unknown",
       "workMode": "unspecified",
       "roleType": null,
@@ -784,7 +2374,8 @@
       "countryName": "Netherlands",
       "region": "europe",
       "remote": false,
-      "visa": "unknown",
+      "visa": "yes",
+      "visaBasis": "source",
       "relocation": "unknown",
       "workMode": "unspecified",
       "roleType": "permanent",
@@ -3298,35 +4889,6 @@
       "sourceHome": "https://www.adzuna.co.uk"
     },
     {
-      "id": "carson-group-director-production-engineering-1cfe2b",
-      "title": "Director, Production Engineering",
-      "company": "Carson Group",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/bpfezc9xgtj38sityicft13uxg6v",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 127000,
-      "salaryMax": 167000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-30T13:27:09.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "hospitality-connection-barcelona-sl-area-director-engineering-ca9881",
       "title": "Area Director, Engineering",
       "company": "HOSPITALITY CONNECTION BARCELONA SL",
@@ -3476,7 +5038,7 @@
           "countryName": "France",
           "region": "europe",
           "remote": false,
-          "applyUrl": "https://www.adzuna.fr/land/ad/5983166863?se=4P5NsMLu8RGjmefEj8-k-A&utm_medium=api&utm_source=8a5b754b&v=BDA547AAB3DBD8E6EE61A2F848DE2B7A1212EB2B"
+          "applyUrl": "https://www.adzuna.fr/land/ad/5983166863?se=EMYFMZzv8RGnrKHPjz-vWw&utm_medium=api&utm_source=8a5b754b&v=BDA547AAB3DBD8E6EE61A2F848DE2B7A1212EB2B"
         },
         {
           "countryIso2": "DE",
@@ -3511,32 +5073,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.es"
-    },
-    {
-      "id": "thermofisher-scientific-regional-director-engineering-clinical-t-4a43b3",
-      "title": "Regional Director, Engineering - Clinical Trials",
-      "company": "ThermoFisher Scientific",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "FR",
-      "countryName": "France",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 95000,
-      "salaryMax": 180000,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-30T08:07:15.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.fr"
     },
     {
       "id": "vincorion-advanced-systems-gmbh-referent-assistent-director-engineering--e78042",
@@ -3756,32 +5292,6 @@
       ]
     },
     {
-      "id": "evergen-operations-engineering-director-sr-direc-4d64c1",
-      "title": "Operations Engineering Director / Sr. Director - Medical Device",
-      "company": "Evergen",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-30T00:51:06.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "spacex-regional-director-field-engineering-c34b1a",
       "title": "Regional Director, Field Engineering",
       "company": "SpaceX",
@@ -3967,30 +5477,30 @@
       "sourceHome": "https://www.adzuna.in"
     },
     {
-      "id": "gea-group-aktiengesellschaft-engineering-director-order-execution-6356d7",
-      "title": "Engineering Director - Order Execution",
-      "company": "GEA Group Aktiengesellschaft",
-      "seniority": "director",
+      "id": "united-overseas-bank-vp-of-network-engineering-united-oversea-bc82db",
+      "title": "VP of Network Engineering - United Overseas Bank",
+      "company": "United Overseas Bank",
+      "seniority": "vp",
       "domain": "engineering",
-      "countryIso2": "IT",
-      "countryName": "Italy",
-      "region": "europe",
+      "countryIso2": "SG",
+      "countryName": "Singapore",
+      "region": "southeast-asia",
       "remote": false,
       "visa": "unknown",
       "relocation": "unknown",
       "workMode": "unspecified",
-      "roleType": "permanent",
-      "salaryMin": 98332,
-      "salaryMax": 98332,
-      "salaryCurrency": "EUR",
+      "roleType": "full-time",
+      "salaryMin": 200000,
+      "salaryMax": 350000,
+      "salaryCurrency": "SGD",
       "salaryPeriod": "annual",
       "salarySource": "estimated",
-      "postedAt": "2026-11-29T18:18:30.000Z",
+      "postedAt": "2026-11-29T17:51:25.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
       ],
-      "sourceHome": "https://www.adzuna.it"
+      "sourceHome": "https://www.adzuna.sg"
     },
     {
       "id": "blackrock-engineering-director-ai-software-enginee-b76742",
@@ -4028,8 +5538,7 @@
       "countryName": "Netherlands",
       "region": "europe",
       "remote": true,
-      "visa": "yes",
-      "visaBasis": "source",
+      "visa": "unknown",
       "relocation": "unknown",
       "locationRestrictions": [
         "Austria",
@@ -4061,7 +5570,7 @@
         "Sweden"
       ],
       "workMode": "onsite",
-      "roleType": "permanent",
+      "roleType": "full-time",
       "experienceMin": 7,
       "experienceMax": 10,
       "salaryMin": 115000,
@@ -4070,9 +5579,8 @@
       "salaryPeriod": "annual",
       "salarySource": "stated",
       "postedAt": "2026-11-29T17:12:13.000Z",
-      "source": "arbeitnow",
+      "source": "himalayas",
       "sources": [
-        "arbeitnow",
         "himalayas"
       ]
     },
@@ -4296,86 +5804,6 @@
       ]
     },
     {
-      "id": "canonical-managed-posts-director-talent-analytics-cd27c2",
-      "title": "Director, Talent Analytics",
-      "company": "Canonical_Managed_Posts",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "DE",
-      "countryName": "Germany",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "experienceMin": 7,
-      "salaryMin": 63500,
-      "salaryMax": 84700,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-29T15:55:36.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
-    },
-    {
-      "id": "canonical-managed-posts-director-talent-analytics-53df5b",
-      "title": "Director, Talent Analytics",
-      "company": "Canonical_Managed_Posts",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "NL",
-      "countryName": "Netherlands",
-      "region": "europe",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "source",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "experienceMin": 7,
-      "salaryMin": 68400,
-      "salaryMax": 83500,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-29T15:55:35.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
-    },
-    {
-      "id": "canonical-managed-posts-director-talent-analytics-ab0ef5",
-      "title": "Director, Talent Analytics",
-      "company": "Canonical_Managed_Posts",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "FR",
-      "countryName": "France",
-      "region": "europe",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "source",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "experienceMin": 7,
-      "salaryMin": 95000,
-      "salaryMax": 180000,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-29T15:55:35.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
-    },
-    {
       "id": "canonical-managed-posts-director-talent-analytics-c2aff5",
       "title": "Director, Talent Analytics",
       "company": "Canonical_Managed_Posts",
@@ -4394,33 +5822,6 @@
       "salaryMin": 100100,
       "salaryMax": 100100,
       "salaryCurrency": "CHF",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-29T15:55:35.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
-    },
-    {
-      "id": "canonical-managed-posts-director-talent-analytics-e24881",
-      "title": "Director, Talent Analytics",
-      "company": "Canonical_Managed_Posts",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "source",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "experienceMin": 7,
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-29T15:55:35.000Z",
@@ -4533,31 +5934,6 @@
       ]
     },
     {
-      "id": "netskope-sr-director-engineering-dspm-33426d",
-      "title": "Sr. Director, Engineering, DSPM",
-      "company": "Netskope",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "salaryMin": 180000,
-      "salaryMax": 366500,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-29T13:49:26-05:00",
-      "source": "greenhouse",
-      "sources": [
-        "greenhouse"
-      ]
-    },
-    {
       "id": "beam-suntory-director-data-engineering-director-data--99cd72",
       "title": "Director Data Engineering Director Data Engineering Madrid, Spain, Md, Es Nov 25, 2026",
       "company": "Beam Suntory",
@@ -4582,32 +5958,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.es"
-    },
-    {
-      "id": "paul-murphy-associates-vp-engineering-22a0d0",
-      "title": "VP Engineering",
-      "company": "Paul Murphy Associates",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-29T09:55:48.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
     },
     {
       "id": "relx-inc-director-software-engineering-85a519",
@@ -4943,6 +6293,32 @@
       "sourceHome": "https://www.adzuna.sg"
     },
     {
+      "id": "capella-hotel-singapore-director-of-engineering-sustainability-037678",
+      "title": "Director of Engineering & Sustainability",
+      "company": "capella hotel, singapore",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "SG",
+      "countryName": "Singapore",
+      "region": "southeast-asia",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 200000,
+      "salaryMax": 350000,
+      "salaryCurrency": "SGD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-11-28T16:54:57.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.sg"
+    },
+    {
       "id": "flex-ltd-director-operations-engineering-e8fc95",
       "title": "Director, Operations & Engineering",
       "company": "Flex Ltd",
@@ -5020,37 +6396,6 @@
       ]
     },
     {
-      "id": "vialytics-director-of-data-analytics-m-f-d-c0f1b3",
-      "title": "Director of Data & Analytics (m/f/d)",
-      "company": "vialytics",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/5d1es2ql2auf5b6kk9cbkrqx532w",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "DE",
-      "countryName": "Germany",
-      "region": "europe",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Germany"
-      ],
-      "workMode": "hybrid",
-      "roleType": "full-time",
-      "experienceMin": 2,
-      "experienceMax": 3,
-      "salaryMin": 63500,
-      "salaryMax": 84700,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-28T12:40:24.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "mcgraw-hill-vp-product-management-literacy-social-st-80207f",
       "title": "VP, Product Management, Literacy & Social Studies",
       "company": "McGraw Hill",
@@ -5110,57 +6455,30 @@
       ]
     },
     {
-      "id": "apexx-head-of-product-b0a01d",
-      "title": "Head of Product",
-      "company": "Apexx",
-      "seniority": "head",
-      "domain": "product",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "source",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "officeDays": 2,
-      "roleType": "full-time",
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-28T09:40:13.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
-    },
-    {
-      "id": "jobgether-vp-engineering-remote-austin-fcd728",
-      "title": "VP Engineering - Remote (Austin)",
-      "company": "Jobgether",
-      "seniority": "vp",
+      "id": "iqvia-associate-director-software-development--751794",
+      "title": "Associate Director Software Development Engineering",
+      "company": "IQVIA",
+      "seniority": "director",
       "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
+      "countryIso2": "PL",
+      "countryName": "Poland",
+      "region": "europe",
       "remote": false,
       "visa": "unknown",
       "relocation": "unknown",
-      "workMode": "remote",
+      "workMode": "unspecified",
       "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
+      "salaryMin": 240000,
+      "salaryMax": 438000,
+      "salaryCurrency": "PLN",
       "salaryPeriod": "annual",
       "salarySource": "estimated",
-      "postedAt": "2026-11-28T08:54:10.000Z",
+      "postedAt": "2026-11-28T08:08:52.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
       ],
-      "sourceHome": "https://www.adzuna.com"
+      "sourceHome": "https://www.adzuna.pl"
     },
     {
       "id": "tandemlaunch-co-founder-vp-of-engineering-smart-texti-e52670",
@@ -5187,33 +6505,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.ca"
-    },
-    {
-      "id": "banyansoftware-atamis-director-of-product-and-technolog-e37d70",
-      "title": "Atamis - Director of Product and Technology",
-      "company": "Banyansoftware",
-      "seniority": "director",
-      "domain": "engineering-product",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "source",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "contract",
-      "experienceMin": 10,
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-28T03:55:24.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
     },
     {
       "id": "zexter-head-of-product-b32cc7",
@@ -5523,57 +6814,6 @@
       "sourceHome": "https://www.adzuna.in"
     },
     {
-      "id": "the-big-jobsite-director-ai-engineering-m-w-d-1cdaae",
-      "title": "Director AI Engineering (m/w/d)",
-      "company": "The BIG Jobsite",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "DE",
-      "countryName": "Germany",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 63500,
-      "salaryMax": 84700,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-27T20:35:41.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.de"
-    },
-    {
-      "id": "mint-solutions-chief-technology-officer-m-w-d-817901",
-      "title": "Chief Technology Officer (m/w/d)",
-      "company": "MINT Solutions",
-      "seniority": "cto",
-      "domain": "technology",
-      "countryIso2": "DE",
-      "countryName": "Germany",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 63500,
-      "salaryMax": 84700,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-27T20:00:34.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
-    },
-    {
       "id": "moog-gmbh-engineering-director-m-w-d-valves-pumps--7330e0",
       "title": "Engineering Director (m/w/d) Valves, Pumps & Hybrid",
       "company": "Moog GmbH",
@@ -5628,32 +6868,6 @@
       "sources": [
         "himalayas"
       ]
-    },
-    {
-      "id": "iqvia-associate-director-software-development--751794",
-      "title": "Associate Director Software Development Engineering",
-      "company": "IQVIA",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "PL",
-      "countryName": "Poland",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 240000,
-      "salaryMax": 438000,
-      "salaryCurrency": "PLN",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-27T18:19:00.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.pl"
     },
     {
       "id": "msd-associate-director-automation-engineerin-633fe9",
@@ -5997,32 +7211,6 @@
       "sourceHome": "https://www.adzuna.it"
     },
     {
-      "id": "jobgether-vp-engineering-remote-chicago-1ab00e",
-      "title": "VP Engineering - Remote (Chicago)",
-      "company": "Jobgether",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-27T07:25:32.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "jobgether-director-engineering-4473d9",
       "title": "Director, Engineering",
       "company": "Jobgether",
@@ -6047,32 +7235,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.ca"
-    },
-    {
-      "id": "jobgether-vp-engineering-remote-boston-a8b3d8",
-      "title": "VP Engineering - Remote (Boston)",
-      "company": "Jobgether",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-27T04:46:18.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
     },
     {
       "id": "cybera-head-of-product-b32cc7",
@@ -6479,32 +7641,6 @@
       "sourceHome": "https://www.adzuna.it"
     },
     {
-      "id": "ore-energy-vp-of-product-engineering-architecture-409821",
-      "title": "VP of Product Engineering & Architecture",
-      "company": "Ore Energy",
-      "seniority": "vp",
-      "domain": "engineering-product",
-      "countryIso2": "NL",
-      "countryName": "Netherlands",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 111400,
-      "salaryMax": 148100,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-26T18:17:11.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.nl"
-    },
-    {
       "id": "ore-energy-vp-of-product-engineering-architecture-b-409821",
       "title": "VP of Product Engineering & Architecture - BESS",
       "company": "Ore Energy",
@@ -6838,37 +7974,6 @@
       ]
     },
     {
-      "id": "journal-technologies-chief-technology-officer-853cfc",
-      "title": "Chief Technology Officer",
-      "company": "Journal Technologies",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/celi5yfeks0alodpyptek3o7dtch",
-      "seniority": "cto",
-      "domain": "technology",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "no",
-      "visaBasis": "posting",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 12,
-      "salaryMin": 225000,
-      "salaryMax": 350000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-26T14:19:39.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "alphasense-director-product-design-ai-experience-df5be0",
       "title": "Director, Product Design (AI Experience)",
       "company": "AlphaSense",
@@ -6998,32 +8103,6 @@
       "sourceHome": "https://www.adzuna.co.uk"
     },
     {
-      "id": "circleci-director-engineering-4c10e5",
-      "title": "Director, Engineering",
-      "company": "CircleCI",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-26T10:07:01.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.co.uk"
-    },
-    {
       "id": "tripledot-studios-product-director-hybrid-casual-3c4057",
       "title": "Product Director (Hybrid Casual)",
       "company": "Tripledot Studios",
@@ -7130,32 +8209,6 @@
       "sourceHome": "https://www.adzuna.ca"
     },
     {
-      "id": "serve-robotics-vp-product-8db8a0",
-      "title": "VP, Product",
-      "company": "Serve Robotics",
-      "seniority": "vp",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "experienceMin": 12,
-      "salaryMin": 240000,
-      "salaryMax": 300000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-26T04:35:36+00:00",
-      "source": "jobicy",
-      "sources": [
-        "jobicy"
-      ]
-    },
-    {
       "id": "help-scout-director-of-product-design-92ad8a",
       "title": "Director of Product Design",
       "company": "Help Scout",
@@ -7229,32 +8282,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-26T01:49:41.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
-      "id": "town-of-clayton-engineering-director-cd6398",
-      "title": "Engineering Director",
-      "company": "Town of Clayton",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 145823,
-      "salaryMax": 160000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-26T01:02:15.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
@@ -7375,35 +8402,6 @@
       ]
     },
     {
-      "id": "indero-director-data-management-604a5d",
-      "title": "Director, Data Management",
-      "company": "Indero",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "CA",
-      "countryName": "Canada",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Canada"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 8,
-      "salaryMin": 141500,
-      "salaryMax": 275000,
-      "salaryCurrency": "CAD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-25T22:21:57.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "barclays-consumer-risk-data-engineer-vp-91a866",
       "title": "Consumer Risk Data Engineer VP",
       "company": "Barclays",
@@ -7428,32 +8426,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.in"
-    },
-    {
-      "id": "bursonglobalcareers-head-of-technology-practice-377bc2",
-      "title": "Head of Technology Practice",
-      "company": "Bursonglobalcareers",
-      "seniority": "head",
-      "domain": "technology",
-      "countryIso2": "FR",
-      "countryName": "France",
-      "region": "europe",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "source",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "roleType": null,
-      "salaryMin": 95000,
-      "salaryMax": 180000,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-25T21:55:34.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
-      ]
     },
     {
       "id": "centro-team-head-of-product-b32cc7",
@@ -7593,32 +8565,6 @@
       "sourceHome": "https://www.adzuna.de"
     },
     {
-      "id": "cargill-software-engineering-procurement-directo-b20525",
-      "title": "Software Engineering Procurement Director",
-      "company": "Cargill",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-25T19:06:17.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "vetsource-vice-president-technology-05fd3e",
       "title": "Vice President, Technology",
       "company": "Vetsource",
@@ -7677,65 +8623,6 @@
       "source": "himalayas",
       "sources": [
         "himalayas"
-      ]
-    },
-    {
-      "id": "circleci-director-engineering-44e79d",
-      "title": "Director, Engineering",
-      "company": "CircleCI",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/bklcg3iufgo8c2tk012rqev2pald",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Canada",
-        "United Kingdom",
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 5,
-      "salaryMin": 221000,
-      "salaryMax": 303000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-25T16:46:21.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "dotfile-product-director-05bc20",
-      "title": "Product Director",
-      "company": "Dotfile",
-      "seniority": "director",
-      "domain": "product",
-      "countryIso2": "FR",
-      "countryName": "France",
-      "region": "europe",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "source",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "experienceMin": 6,
-      "salaryMin": 75000,
-      "salaryMax": 75000,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-25T15:40:20.000Z",
-      "source": "arbeitnow",
-      "sources": [
-        "arbeitnow"
       ]
     },
     {
@@ -8022,32 +8909,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-25T15:03:43.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.co.uk"
-    },
-    {
-      "id": "morgan-stanley-full-stack-software-engineer-vp-6c8812",
-      "title": "Full Stack Software Engineer - VP",
-      "company": "Morgan Stanley",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-25T15:03:41.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
@@ -9163,31 +10024,6 @@
       ]
     },
     {
-      "id": "toptal-chief-technology-officer-us-based-a17fcd",
-      "title": "Chief Technology Officer - US-Based",
-      "company": "Toptal",
-      "seniority": "cto",
-      "domain": "technology",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-24T04:25:37+00:00",
-      "source": "jobicy",
-      "sources": [
-        "jobicy"
-      ]
-    },
-    {
       "id": "gallery-systems-director-of-product-management-b8f537",
       "title": "Director of Product Management",
       "company": "Gallery Systems",
@@ -9358,32 +10194,6 @@
       ]
     },
     {
-      "id": "bureau-des-talents-cto-chief-technology-officer-saas-ia-54f77e",
-      "title": "CTO / Chief Technology Officer – SaaS & IA",
-      "company": "Bureau des Talents",
-      "seniority": "cto",
-      "domain": "technology",
-      "countryIso2": "FR",
-      "countryName": "France",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 95000,
-      "salaryMax": 180000,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-23T17:58:01.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.fr"
-    },
-    {
       "id": "beigene-associate-director-enterprise-data-gover-6da502",
       "title": "Associate Director, Enterprise Data Governance",
       "company": "BeiGene",
@@ -9412,32 +10222,6 @@
       "sources": [
         "himalayas"
       ]
-    },
-    {
-      "id": "solera-holdings-llc-director-engineering-888fd1",
-      "title": "Director, Engineering",
-      "company": "Solera Holdings, LLC.",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "IN",
-      "countryName": "India",
-      "region": "india",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "permanent",
-      "salaryMin": 5000000,
-      "salaryMax": 15000000,
-      "salaryCurrency": "INR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-23T16:56:54.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.in"
     },
     {
       "id": "lifelancer-director-ai-foundations-engineering-2-op-a132b6",
@@ -9525,32 +10309,6 @@
       ]
     },
     {
-      "id": "upgrade-senior-director-fraud-analytics-d196e5",
-      "title": "Senior Director, Fraud Analytics",
-      "company": "Upgrade",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "roleType": null,
-      "experienceMin": 6,
-      "salaryMin": 180000,
-      "salaryMax": 200000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-23T13:15:59-05:00",
-      "source": "greenhouse",
-      "sources": [
-        "greenhouse"
-      ]
-    },
-    {
       "id": "spotlight-sports-group-engineering-director-b2c-a57e5d",
       "title": "Engineering Director (B2C)",
       "company": "Spotlight Sports Group",
@@ -9597,32 +10355,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-23T09:09:18.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.ca"
-    },
-    {
-      "id": "photonic-vp-software-engineering-36fe38",
-      "title": "VP, Software Engineering",
-      "company": "Photonic",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "CA",
-      "countryName": "Canada",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 141500,
-      "salaryMax": 275000,
-      "salaryCurrency": "CAD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-23T09:03:26.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
@@ -9859,32 +10591,6 @@
       ]
     },
     {
-      "id": "monks-director-engineering-b64ea4",
-      "title": "Director - Engineering",
-      "company": "Monks",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "IN",
-      "countryName": "India",
-      "region": "india",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 5000000,
-      "salaryMax": 15000000,
-      "salaryCurrency": "INR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-21T22:31:26.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.in"
-    },
-    {
       "id": "medtronic-engineering-director-software-systems-e51f49",
       "title": "Engineering Director - Software & Systems",
       "company": "Medtronic",
@@ -9909,37 +10615,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.in"
-    },
-    {
-      "id": "achieve-director-product-management-debt-optimiz-23218d",
-      "title": "Director, Product Management (Debt Optimizer)",
-      "company": "Achieve",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/0gm8tkvv2ep25s06klcwltfpt9gs",
-      "seniority": "director",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "no",
-      "visaBasis": "posting",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "hybrid",
-      "roleType": "full-time",
-      "experienceMin": 10,
-      "salaryMin": 210000,
-      "salaryMax": 240000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-21T21:19:09.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
     },
     {
       "id": "acumatica-vp-data-engineering-and-data-science-ac00e4",
@@ -10273,32 +10948,6 @@
       ]
     },
     {
-      "id": "efci-group-ltd-director-of-solution-engineering-196b4a",
-      "title": "Director of Solution Engineering",
-      "company": "EFCI Group Ltd",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "roleType": "contract",
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-21T14:40:05.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.co.uk"
-    },
-    {
       "id": "designed-conveyor-systems-director-mhe-systems-engineering-7eb06c",
       "title": "Director, MHE Systems Engineering",
       "company": "Designed Conveyor Systems",
@@ -10437,32 +11086,6 @@
       "sources": [
         "himalayas"
       ]
-    },
-    {
-      "id": "control-tec-engineering-director-426e0d",
-      "title": "Engineering Director",
-      "company": "Control Tec",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-21T06:14:36.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
     },
     {
       "id": "collective-work-interim-head-of-software-directeur-softw-95c3ba",
@@ -10777,35 +11400,6 @@
       "source": "workable",
       "sources": [
         "workable"
-      ]
-    },
-    {
-      "id": "arise-app-chief-technology-officer-mobile-app-m-f--b6fb1d",
-      "title": "Chief Technology Officer (Mobile app, M/F/D)",
-      "company": "Arise App",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/wu6v7a76bsz6t1vgdd6rgkz13ip6",
-      "seniority": "cto",
-      "domain": "technology",
-      "countryIso2": "RS",
-      "countryName": "Serbia",
-      "region": "europe",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Serbia"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 2100156,
-      "salaryMax": 2100156,
-      "salaryCurrency": "RSD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-20T20:08:00.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
       ]
     },
     {
@@ -11463,58 +12057,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-19T22:26:56.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
-      "id": "ocbc-associate-vp-fullstack-engineering-ocbc-fbca9a",
-      "title": "Associate VP (Fullstack Engineering) - OCBC",
-      "company": "OCBC",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-19T22:26:50.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
-      "id": "ocbc-assistant-vp-engineering-ocbc-4aafb3",
-      "title": "Assistant VP (Engineering) - OCBC",
-      "company": "OCBC",
-      "seniority": "avp",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-19T22:26:47.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
@@ -12723,37 +13265,6 @@
       ]
     },
     {
-      "id": "octave-head-of-data-platform-ai-32e184",
-      "title": "Head of Data Platform & AI",
-      "company": "Octave",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/4ahmcgouqm18frwb4tyo5jrerws0",
-      "seniority": "head",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "no",
-      "visaBasis": "posting",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 8,
-      "salaryMin": 239300,
-      "salaryMax": 280000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T18:08:29.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "pointclickcare-svp-product-management-data-products-str-218067",
       "title": "SVP, Product Management – Data Products & Strategy",
       "company": "PointClickCare",
@@ -13263,96 +13774,6 @@
       "workMode": "remote",
       "roleType": "full-time",
       "postedAt": "2026-11-19T18:03:34.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "molina-healthcare-vp-applications-enterprise-data-analytic-46f047",
-      "title": "VP, Applications - Enterprise Data Analytics - Remote",
-      "company": "Molina Healthcare",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/6jgknq0d0zzyaa0zhnhlcl6b62tq",
-      "seniority": "vp",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 12,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-19T17:47:41.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "cotiviti-director-product-management-4eb7b5",
-      "title": "Director Product Management",
-      "company": "Cotiviti",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/trgadbn304p1z5k3mse5mdsd6avg",
-      "seniority": "director",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": null,
-      "experienceMin": 10,
-      "salaryMin": 165000,
-      "salaryMax": 215000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T17:47:25.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "cotiviti-vp-product-interoperability-7f35c0",
-      "title": "VP Product Interoperability",
-      "company": "Cotiviti",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/trgadbn304p1z5k3mse5mdsd6avg",
-      "seniority": "vp",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": null,
-      "experienceMin": 15,
-      "salaryMin": 225000,
-      "salaryMax": 265000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T17:47:25.000Z",
       "source": "himalayas",
       "sources": [
         "himalayas"
@@ -13873,35 +14294,6 @@
       ]
     },
     {
-      "id": "ifit-vp-subscription-product-4477dd",
-      "title": "VP, Subscription Product",
-      "company": "iFIT",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/j39fnuyb98v7z06br097bfbhas1e",
-      "seniority": "vp",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 200000,
-      "salaryMax": 225000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T17:43:47.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "claritas-rx-director-of-engineering-solution-enginee-1d1b11",
       "title": "Director of Engineering, Solution Engineering and Support",
       "company": "Claritas Rx",
@@ -14012,35 +14404,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-19T17:36:43.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "huzzle-vp-of-automation-engineering-b91ea4",
-      "title": "VP of Automation Engineering",
-      "company": "Huzzle",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/9lc6nafazoy08dhh3b539jxnxt0y",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "PL",
-      "countryName": "Poland",
-      "region": "europe",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Poland"
-      ],
-      "workMode": "remote",
-      "roleType": "freelance",
-      "salaryMin": 240000,
-      "salaryMax": 438000,
-      "salaryCurrency": "PLN",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-19T17:36:17.000Z",
       "source": "himalayas",
       "sources": [
         "himalayas"
@@ -14194,28 +14557,6 @@
       ]
     },
     {
-      "id": "mashreq-vp-stream-head-data-analytics-for-functi-e340ca",
-      "title": "VP, Stream Head - Data Analytics for Functions.MGN Pak - TECH - Data Management.",
-      "company": "Mashreq",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/ojn0r57y5l9z11iqx1sjr7ge6ryz",
-      "seniority": "vp",
-      "domain": "engineering",
-      "region": null,
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Pakistan"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "postedAt": "2026-11-19T17:34:11.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "corcentric-svp-technology-6803b8",
       "title": "SVP, Technology",
       "company": "Corcentric",
@@ -14297,35 +14638,6 @@
       "salaryMin": 138060,
       "salaryMax": 220730,
       "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-19T17:33:59.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "trade-nation-head-of-data-ai-9e57d7",
-      "title": "Head of Data & AI",
-      "company": "Trade Nation",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/fsoa5aldq5s69qi91jv71dpu6s9r",
-      "seniority": "head",
-      "domain": "data",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United Kingdom"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-19T17:33:59.000Z",
@@ -15241,36 +15553,6 @@
       ]
     },
     {
-      "id": "bristol-myers-squibb-director-real-world-data-strategy-32d7de",
-      "title": "Director, Real World Data Strategy",
-      "company": "Bristol Myers Squibb",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/v4gychy0mz4njehiw75bsjl7kx9m",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 10,
-      "salaryMin": 197800,
-      "salaryMax": 239681,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T17:12:38.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "mashreq-vice-president-technology-mgn-pak-tech-t-042f5f",
       "title": "Vice President - Technology.MGN Pak - TECH - Transformation Office.MIT - PAKCOE",
       "company": "Mashreq",
@@ -15843,36 +16125,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-19T17:04:40.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "leapxpert-director-of-platform-engineering-d00955",
-      "title": "Director of Platform Engineering",
-      "company": "LeapXpert",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/nr7mtljjno0qqrwue084v0om7d4z",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Singapore"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 15,
-      "salaryMin": 1000000,
-      "salaryMax": 1000000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T17:04:16.000Z",
       "source": "himalayas",
       "sources": [
         "himalayas"
@@ -16458,37 +16710,6 @@
       "workMode": "remote",
       "roleType": "full-time",
       "experienceMin": 10,
-      "postedAt": "2026-11-19T17:01:01.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "oura-health-ltd-senior-director-of-engineering-280202",
-      "title": "Senior Director of Engineering",
-      "company": "Oura Health Ltd",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/6aog8fktj0cxd498p9i1ritqvtgs",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 10,
-      "experienceMax": 15,
-      "salaryMin": 212500,
-      "salaryMax": 308000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
       "postedAt": "2026-11-19T17:01:01.000Z",
       "source": "himalayas",
       "sources": [
@@ -18114,66 +18335,6 @@
       ]
     },
     {
-      "id": "zoominfo-head-of-data-partnership-fbfc9d",
-      "title": "Head of Data Partnership",
-      "company": "ZoomInfo",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/iicqct1gxso4f4s53xh2yuseadxy",
-      "seniority": "head",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 8,
-      "salaryMin": 143500,
-      "salaryMax": 225500,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T16:43:03.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "ypo-senior-director-technology-operations-se-a95586",
-      "title": "Senior Director, Technology Operations & Security",
-      "company": "YPO",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/6i06ad03xd65dak3gyasbvgt8iyi",
-      "seniority": "director",
-      "domain": "technology",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 10,
-      "salaryMin": 171700,
-      "salaryMax": 223200,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T16:42:27.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "phaedon-llc-director-senior-director-technology-refe-dee50c",
       "title": "Director / Senior Director, Technology & Referral Partnerships",
       "company": "Phaedon, LLC",
@@ -18221,36 +18382,6 @@
       ],
       "workMode": "remote",
       "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-19T16:41:13.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "mosai-vice-president-applied-ai-and-data-scien-20efe6",
-      "title": "Vice President, Applied AI and Data Science",
-      "company": "Mosai",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/odr4w5ckgata5zbv7smmvq6lcngb",
-      "seniority": "vp",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "hybrid",
-      "roleType": "full-time",
-      "experienceMin": 10,
       "salaryMin": 138060,
       "salaryMax": 220730,
       "salaryCurrency": "USD",
@@ -18374,36 +18505,6 @@
       "salaryMin": 141200,
       "salaryMax": 211800,
       "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-11-19T16:40:25.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "oportun-senior-director-of-product-management-r1-cbdb06",
-      "title": "Senior Director of Product Management (R14361)",
-      "company": "Oportun",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/mtcswygt5naj0u07pcpl1v7ak8en",
-      "seniority": "director",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 8,
-      "salaryMin": 174900,
-      "salaryMax": 279800,
-      "salaryCurrency": "USD",
       "salaryPeriod": "annual",
       "salarySource": "stated",
       "postedAt": "2026-11-19T16:40:25.000Z",
@@ -18605,35 +18706,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-11-19T16:38:47.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "rvu-head-of-data-engineering-cdf2f4",
-      "title": "Head of Data - Engineering",
-      "company": "RVU",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/fm4br7mjz0b9dmj37cqoikulj9sz",
-      "seniority": "head",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United Kingdom"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-19T16:38:41.000Z",
       "source": "himalayas",
       "sources": [
         "himalayas"
@@ -19060,58 +19132,6 @@
       "sourceHome": "https://www.adzuna.de"
     },
     {
-      "id": "skyworks-global-pte-ltd-director-engineering-b56baf",
-      "title": "Director, Engineering",
-      "company": "Skyworks Global Pte Ltd",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-18T20:25:11.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
-      "id": "skyworks-global-industrial-engineering-director-c888ab",
-      "title": "Global Industrial Engineering Director",
-      "company": "Skyworks",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-18T20:22:04.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
       "id": "docker-director-product-management-sandboxes-f93190",
       "title": "Director, Product Management, Sandboxes",
       "company": "Docker",
@@ -19418,32 +19438,6 @@
       ]
     },
     {
-      "id": "pwc-tax-innovation-software-engineering-dire-d09ef1",
-      "title": "Tax Innovation - Software Engineering - Director",
-      "company": "PwC",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-18T08:07:48.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "kong-senior-director-solutions-engineering-81f9e2",
       "title": "Senior Director, Solutions Engineering",
       "company": "Kong",
@@ -19474,32 +19468,6 @@
       ]
     },
     {
-      "id": "united-overseas-bank-vp-of-data-engineering-united-overseas-b-848536",
-      "title": "VP of Data Engineering - United Overseas Bank",
-      "company": "United Overseas Bank",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-17T22:33:57.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
       "id": "openingsfirst-director-engineering-98cb3f",
       "title": "Director Engineering",
       "company": "OpeningsFirst",
@@ -19524,32 +19492,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.in"
-    },
-    {
-      "id": "pfizer-director-ai-applications-engineering-lea-36a863",
-      "title": "Director, AI Applications Engineering Lead",
-      "company": "Pfizer",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-17T16:55:53.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.co.uk"
     },
     {
       "id": "samsara-head-of-data-science-d4a24d",
@@ -19890,32 +19832,6 @@
       "sourceHome": "https://www.adzuna.in"
     },
     {
-      "id": "okx-frontend-engineering-director-trading-ai-7a229f",
-      "title": "Frontend Engineering Director – Trading & AI",
-      "company": "Okx",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-16T19:44:32.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
       "id": "aurecon-singapore-ltd-senior-building-engineering-director-f72fa1",
       "title": "Senior Building Engineering Director",
       "company": "AURECON SINGAPORE  LTD.",
@@ -20148,32 +20064,6 @@
       ]
     },
     {
-      "id": "point-professional-recruitment-ltd-engineering-commerical-director-44b22f",
-      "title": "Engineering Commerical Director",
-      "company": "Point Professional Recruitment LTD",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-16T15:59:08.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.co.uk"
-    },
-    {
       "id": "figma-director-product-design-systems-infrastr-c973ee",
       "title": "Director, Product Design - Systems & Infrastructure",
       "company": "Figma",
@@ -20259,7 +20149,7 @@
       "visa": "unknown",
       "relocation": "unknown",
       "workMode": "hybrid",
-      "roleType": null,
+      "roleType": "full-time",
       "experienceMin": 15,
       "salaryMin": 200000,
       "salaryMax": 240000,
@@ -20405,7 +20295,7 @@
     {
       "id": "jie-shun-jia-engineering-director-53f8ce",
       "title": "Engineering Director",
-      "company": "JIE SHUN JIA",
+      "company": "jie shun jia",
       "seniority": "director",
       "domain": "engineering",
       "countryIso2": "SG",
@@ -20535,32 +20425,6 @@
       "sources": [
         "himalayas"
       ]
-    },
-    {
-      "id": "grand-design-rv-engineering-director-fc917d",
-      "title": "Engineering Director",
-      "company": "Grand Design RV",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-14T20:09:05.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
     },
     {
       "id": "truveta-director-of-engineering-intelligence-pla-37aa59",
@@ -20930,32 +20794,6 @@
       ]
     },
     {
-      "id": "exthymic-director-of-product-9d1037",
-      "title": "Director of Product",
-      "company": "Exthymic",
-      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/732075/logo",
-      "seniority": "director",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-13T01:55:54.304Z",
-      "source": "workable",
-      "sources": [
-        "workable"
-      ]
-    },
-    {
       "id": "micro1-director-of-engineering-internal-platfor-d03066",
       "title": "Director of Engineering, Internal Platforms",
       "company": "micro1",
@@ -21218,32 +21056,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.de"
-    },
-    {
-      "id": "united-overseas-bank-vp-of-network-engineering-united-oversea-bc82db",
-      "title": "VP of Network Engineering - United Overseas Bank",
-      "company": "United Overseas Bank",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-12T15:40:13.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
     },
     {
       "id": "marriott-louisville-director-of-engineering-98fd19",
@@ -21776,32 +21588,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.co.uk"
-    },
-    {
-      "id": "pwc-engineering-director-google-cloud-fed8a9",
-      "title": "Engineering Director, Google Cloud",
-      "company": "PwC",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-11T08:12:18.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
     },
     {
       "id": "marriott-director-of-engineering-c0c0e9",
@@ -22421,31 +22207,6 @@
       ]
     },
     {
-      "id": "leena-ai-vp-of-product-b7f58b",
-      "title": "VP of Product",
-      "company": "Leena AI",
-      "seniority": "vp",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-09T18:46:33.901Z",
-      "source": "workable",
-      "sources": [
-        "workable"
-      ]
-    },
-    {
       "id": "proactive-technology-management-director-of-business-technology-ai-401d19",
       "title": "Director of Business Technology & AI",
       "company": "Proactive Technology Management",
@@ -22734,32 +22495,6 @@
       "sourceHome": "https://www.adzuna.pl"
     },
     {
-      "id": "entegris-inc-asia-quality-engineering-director-f85532",
-      "title": "Asia Quality Engineering Director",
-      "company": "Entegris, Inc.",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "permanent",
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-07T17:45:24.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
       "id": "terry-parris-associates-limited-director-of-engineering-11103c",
       "title": "Director of Engineering",
       "company": "TERRY PARRIS ASSOCIATES LIMITED",
@@ -22772,7 +22507,7 @@
       "visa": "unknown",
       "relocation": "unknown",
       "workMode": "unspecified",
-      "roleType": "full-time",
+      "roleType": "contract",
       "salaryMin": 69515,
       "salaryMax": 119408,
       "salaryCurrency": "GBP",
@@ -23149,32 +22884,6 @@
       "sources": [
         "workable"
       ]
-    },
-    {
-      "id": "accenture-pte-ltd-ai-engineering-associate-director-e50878",
-      "title": "AI Engineering Associate Director",
-      "company": "accenture pte ltd",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-06T13:11:12.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
     },
     {
       "id": "samsara-director-product-design-8912b8",
@@ -23619,6 +23328,32 @@
       ]
     },
     {
+      "id": "morgan-stanley-full-stack-software-engineer-vp-6c8812",
+      "title": "Full Stack Software Engineer - VP",
+      "company": "Morgan Stanley",
+      "seniority": "vp",
+      "domain": "engineering",
+      "countryIso2": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": "full-time",
+      "salaryMin": 69515,
+      "salaryMax": 119408,
+      "salaryCurrency": "GBP",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-11-05T08:37:02.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.co.uk"
+    },
+    {
       "id": "insight-global-vp-engineering-70aa14",
       "title": "VP, Engineering",
       "company": "Insight Global",
@@ -23981,32 +23716,6 @@
       ]
     },
     {
-      "id": "phillips-and-temro-board-engineering-director-f886b9",
-      "title": "Engineering Director",
-      "company": "Phillips and Temro Board",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-04T05:55:16.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "citigroup-low-latency-e-trading-software-engineer--16ad3c",
       "title": "Low Latency E-Trading Software Engineer (VP)",
       "company": "Citigroup",
@@ -24057,32 +23766,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.ca"
-    },
-    {
-      "id": "sumitomo-mitsui-banking-corporation-assistant-vp-network-engineering-sumitom-3da91f",
-      "title": "Assistant VP (Network Engineering) - Sumitomo Mitsui Banking Corporation",
-      "company": "Sumitomo Mitsui Banking Corporation",
-      "seniority": "avp",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "permanent",
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-03T23:22:38.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
     },
     {
       "id": "tjm-labs-director-of-engineering-global-remote-e3b42d",
@@ -24243,32 +23926,6 @@
       "sourceHome": "https://www.adzuna.fr"
     },
     {
-      "id": "cd-projekt-red-engineering-director-2a2265",
-      "title": "Engineering Director",
-      "company": "CD PROJEKT RED",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "PL",
-      "countryName": "Poland",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 240000,
-      "salaryMax": 438000,
-      "salaryCurrency": "PLN",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-03T02:00:07.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.pl"
-    },
-    {
       "id": "carnall-farrar-head-of-technology-and-automation-58e81c",
       "title": "Head of Technology and Automation",
       "company": "Carnall Farrar",
@@ -24423,6 +24080,32 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.sg"
+    },
+    {
+      "id": "medvidi-vp-of-product-667ee9",
+      "title": "VP of Product",
+      "company": "MEDvidi",
+      "seniority": "vp",
+      "domain": "product",
+      "countryIso2": "ES",
+      "countryName": "Spain",
+      "region": "europe",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "unspecified",
+      "roleType": null,
+      "salaryMin": 39200,
+      "salaryMax": 48500,
+      "salaryCurrency": "EUR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-11-02T15:06:52.000Z",
+      "source": "adzuna",
+      "sources": [
+        "adzuna"
+      ],
+      "sourceHome": "https://www.adzuna.es"
     },
     {
       "id": "medvidi-inc-vp-of-ai-first-product-engineering-aeb07f",
@@ -24632,32 +24315,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.fr"
-    },
-    {
-      "id": "algonquin-resort-lp-director-of-engineering-40417e",
-      "title": "Director of Engineering",
-      "company": "Algonquin Resort LP",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "CA",
-      "countryName": "Canada",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 141500,
-      "salaryMax": 275000,
-      "salaryCurrency": "CAD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-11-02T07:19:26.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.ca"
     },
     {
       "id": "mash-head-of-creative-technology-enablement-0fd7ef",
@@ -25027,32 +24684,6 @@
       "sourceHome": "https://www.adzuna.in"
     },
     {
-      "id": "gic-private-limited-vp-middleware-engineer-technology-group-edcfa0",
-      "title": "VP, Middleware Engineer, Technology Group",
-      "company": "GIC Private Limited",
-      "seniority": "vp",
-      "domain": "technology",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "permanent",
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-31T13:38:49.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
       "id": "citigroup-vp-senior-software-engineer-java-distrib-1b9fd0",
       "title": "VP Senior Software Engineer - Java & Distributed Systems",
       "company": "Citigroup",
@@ -25351,7 +24982,7 @@
       "visa": "unknown",
       "relocation": "unknown",
       "workMode": "unspecified",
-      "roleType": "contract",
+      "roleType": "full-time",
       "salaryMin": 240000,
       "salaryMax": 438000,
       "salaryCurrency": "PLN",
@@ -26550,33 +26181,6 @@
       "sourceHome": "https://www.adzuna.in"
     },
     {
-      "id": "total-life-inc-founding-head-of-engineering-and-ai-of-a-19a4ca",
-      "title": "Founding Head of Engineering and AI of a Seed Stage Startup",
-      "company": "Total Life, Inc.",
-      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/695386/logo",
-      "seniority": "head",
-      "domain": "engineering",
-      "countryIso2": "CA",
-      "countryName": "Canada",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "roleType": "full-time",
-      "salaryMin": 141500,
-      "salaryMax": 275000,
-      "salaryCurrency": "CAD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-24T19:55:08.000Z",
-      "source": "workable",
-      "sources": [
-        "workable",
-        "adzuna"
-      ]
-    },
-    {
       "id": "jac-recruitment-consultant-cto-ai-driven-saas-growth-innovation-b7ad75",
       "title": "CTO — AI-Driven SaaS Growth & Innovation",
       "company": "JAC Recruitment Consultant",
@@ -27002,32 +26606,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-10-22T16:44:22.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
-      "id": "patec-pte-ltd-engineering-director-5507ab",
-      "title": "Engineering Director",
-      "company": "patec pte. ltd.",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-22T16:44:13.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
@@ -28703,32 +28281,6 @@
       "sourceHome": "https://www.adzuna.sg"
     },
     {
-      "id": "dbs-senior-vp-engineering-lead-core-banking--da280c",
-      "title": "Senior VP, Engineering Lead — Core Banking Transformation",
-      "company": "DBS",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-16T17:41:28.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
       "id": "foundever-director-procurement-technology-tower-le-eb6395",
       "title": "Director Procurement - Technology Tower Lead (Remote, Texas, US)",
       "company": "Foundever",
@@ -28807,6 +28359,32 @@
       "source": "workable",
       "sources": [
         "workable"
+      ]
+    },
+    {
+      "id": "mongodb-director-of-global-security-engineering-306f67",
+      "title": "Director of Global Security Engineering",
+      "company": "MongoDB",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "IN",
+      "countryName": "India",
+      "region": "india",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "hybrid",
+      "roleType": null,
+      "experienceMin": 12,
+      "salaryMin": 5000000,
+      "salaryMax": 15000000,
+      "salaryCurrency": "INR",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-10-16T10:18:15-04:00",
+      "source": "greenhouse",
+      "sources": [
+        "greenhouse"
       ]
     },
     {
@@ -29497,27 +29075,6 @@
       ]
     },
     {
-      "id": "qiddiya-investment-company-director-geospatial-data-governance-077d9f",
-      "title": "Director - Geospatial Data Governance",
-      "company": "Qiddiya Investment Company",
-      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/663803/logo",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "SA",
-      "countryName": "Saudi Arabia",
-      "region": "middle-east",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "postedAt": "2026-10-13T12:11:06.228Z",
-      "source": "workable",
-      "sources": [
-        "workable"
-      ]
-    },
-    {
       "id": "gitlab-director-analytics-engineering-7c5cb8",
       "title": "Director, Analytics Engineering",
       "company": "GitLab",
@@ -29599,32 +29156,6 @@
       "sources": [
         "workable"
       ]
-    },
-    {
-      "id": "medvidi-vp-of-product-667ee9",
-      "title": "VP of Product",
-      "company": "MEDvidi",
-      "seniority": "vp",
-      "domain": "product",
-      "countryIso2": "ES",
-      "countryName": "Spain",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 39200,
-      "salaryMax": 48500,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-13T04:06:47.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.es"
     },
     {
       "id": "ro-senior-director-product-security-832cfe",
@@ -29897,32 +29428,6 @@
       "sourceHome": "https://www.adzuna.in"
     },
     {
-      "id": "bullspree-engineering-head-ec593b",
-      "title": "Engineering Head",
-      "company": "Bullspree",
-      "seniority": "head",
-      "domain": "engineering",
-      "countryIso2": "IN",
-      "countryName": "India",
-      "region": "india",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 5000000,
-      "salaryMax": 15000000,
-      "salaryCurrency": "INR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-11T16:59:26.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.in"
-    },
-    {
       "id": "pro-global-search-gmbh-chief-technology-officer-ai-systems-mult-8589ee",
       "title": "Chief Technology Officer, AI Systems & Multi-Agent Architecture",
       "company": "PRO-Global Search GmbH",
@@ -30144,32 +29649,6 @@
       "sourceHome": "https://www.adzuna.de"
     },
     {
-      "id": "smbc-vp-data-engineer-cc60a8",
-      "title": "VP, Data Engineer",
-      "company": "SMBC",
-      "seniority": "vp",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-09T08:22:54.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "okx-senior-product-director-ai-agent-17add1",
       "title": "Senior Product Director, AI & Agent",
       "company": "OKX",
@@ -30193,32 +29672,6 @@
       "sources": [
         "greenhouse"
       ]
-    },
-    {
-      "id": "rmr-international-private-limited-electrical-engineering-director-223b15",
-      "title": "ELECTRICAL ENGINEERING DIRECTOR",
-      "company": "RMR INTERNATIONAL PRIVATE LIMITED",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-08T21:23:15.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
     },
     {
       "id": "doctolib-director-of-ai-developer-experience-plat-3f57ef",
@@ -30432,36 +29885,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.in"
-    },
-    {
-      "id": "workiva-vice-president-of-product-and-technology-d5a4bb",
-      "title": "Vice President of Product and Technology PMO",
-      "company": "Workiva",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/k0idguj5sbxm0rcaytibe24r51pb",
-      "seniority": "vp",
-      "domain": "engineering-product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "hybrid",
-      "roleType": "full-time",
-      "experienceMin": 12,
-      "salaryMin": 247400,
-      "salaryMax": 345000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-10-07T18:14:56.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
     },
     {
       "id": "tide-director-of-engineering-kyx-a2fec6",
@@ -30745,33 +30168,6 @@
       "sourceHome": "https://www.adzuna.co.uk"
     },
     {
-      "id": "burson-vice-president-earned-media-technology-b-8e98ae",
-      "title": "Vice President, Earned Media, Technology - Burson",
-      "company": "Burson",
-      "seniority": "vp",
-      "domain": "technology",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "roleType": null,
-      "experienceMin": 10,
-      "experienceMax": 12,
-      "salaryMin": 75000,
-      "salaryMax": 180000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-10-07T08:57:28-04:00",
-      "source": "greenhouse",
-      "sources": [
-        "greenhouse"
-      ]
-    },
-    {
       "id": "celonis-director-management-technology-dach-cpg--1e8a32",
       "title": "Director, Management & Technology (DACH) - CPG/Retail",
       "company": "Celonis",
@@ -30936,32 +30332,6 @@
       "sources": [
         "himalayas"
       ]
-    },
-    {
-      "id": "getgo-technologies-pte-ltd-director-of-engineering-97cc80",
-      "title": "Director of Engineering",
-      "company": "GETGO TECHNOLOGIES PTE. LTD.",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-06T16:38:34.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
     },
     {
       "id": "celonis-director-value-engineering-dach-cpg-reta-c25a3b",
@@ -31167,32 +30537,6 @@
       ]
     },
     {
-      "id": "elektrotechnik-feinmechanik-optik-karrie-referent-assistent-director-engineering--cdb958",
-      "title": "Referent/Assistent Director Engineering (all genders)",
-      "company": "Elektrotechnik, Feinmechanik & Optik Karriere",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "DE",
-      "countryName": "Germany",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 63500,
-      "salaryMax": 84700,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-05T18:32:28.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.de"
-    },
-    {
       "id": "first-circle-vp-of-engineering-0f88dd",
       "title": "VP of Engineering",
       "company": "First Circle",
@@ -31285,66 +30629,6 @@
       ]
     },
     {
-      "id": "krisvconsulting-services-pte-ltd-vice-president-data-governance-126862",
-      "title": "Vice President – Data Governance",
-      "company": "Krisvconsulting Services Pte Ltd",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/zm9850h6ebh8i0kndes18xu2jqfq",
-      "seniority": "vp",
-      "domain": "data",
-      "countryIso2": "MY",
-      "countryName": "Malaysia",
-      "region": "southeast-asia",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Malaysia"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 10,
-      "salaryMin": 304800,
-      "salaryMax": 304800,
-      "salaryCurrency": "MYR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-04T16:49:21.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "tasq-staffing-solutions-vice-president-data-engineering-0cf69b",
-      "title": "Vice President, Data Engineering",
-      "company": "TASQ Staffing Solutions",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/65yx9gfw8eib1cs26lw9p4dfhizp",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 12,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-04T14:28:51.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "nscale-director-electrical-engineering-amers-1eb732",
       "title": "Director, Electrical Engineering, AMERS",
       "company": "Nscale",
@@ -31371,66 +30655,6 @@
       "sourceHome": "https://www.adzuna.es"
     },
     {
-      "id": "kate-worthington-director-of-data-b4bb65",
-      "title": "Director Of Data",
-      "company": "Kate Worthington",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/ln12sqeyo5qeugotus8jynq7rajw",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "TH",
-      "countryName": "Thailand",
-      "region": "southeast-asia",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "Thailand"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 10,
-      "salaryMin": 1200000,
-      "salaryMax": 1800000,
-      "salaryCurrency": "THB",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-04T07:58:29.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
-      "id": "thehivecareers-head-of-engineering-insurance-investment-03a14d",
-      "title": "Head of Engineering — Insurance & Investments",
-      "company": "TheHiveCareers",
-      "companyLogoUrl": "https://cdn-images.himalayas.app/cj85pdd0870xaq5xdxhby508bzul",
-      "seniority": "head",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "locationRestrictions": [
-        "United States"
-      ],
-      "workMode": "remote",
-      "roleType": "full-time",
-      "experienceMin": 18,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-04T05:29:13.000Z",
-      "source": "himalayas",
-      "sources": [
-        "himalayas"
-      ]
-    },
-    {
       "id": "innvest-director-of-engineering-acb325",
       "title": "Director of Engineering",
       "company": "InnVest",
@@ -31455,58 +30679,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.ca"
-    },
-    {
-      "id": "aptiv-engineering-director-3d6810",
-      "title": "Engineering Director",
-      "company": "Aptiv",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-03T04:46:45.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
-      "id": "antenna-group-head-of-technology-digital-product-aa680e",
-      "title": "Head of Technology & Digital Product",
-      "company": "Antenna Group",
-      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/646080/logo",
-      "seniority": "head",
-      "domain": "engineering-product",
-      "countryIso2": "GR",
-      "countryName": "Greece",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 30360,
-      "salaryMax": 142284,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-10-02T15:48:50.661Z",
-      "source": "workable",
-      "sources": [
-        "workable"
-      ]
     },
     {
       "id": "citi-low-latency-e-trading-software-engineer--e0036d",
@@ -31860,6 +31032,7 @@
       "relocation": "no",
       "workMode": "hybrid",
       "roleType": null,
+      "experienceMin": 10,
       "salaryMin": 314580,
       "salaryMax": 550515,
       "salaryCurrency": "USD",
@@ -31892,7 +31065,7 @@
           "countryName": "United States",
           "region": "north-america",
           "remote": false,
-          "applyUrl": "https://jobs.workable.com/view/oWxeDRMVBkLFDAen5svhBg/hybrid-co-founder-%26-cto%2C-ai-for-predictable-drug-discovery-and-development-in-san-francisco-at-deep-science-ventures"
+          "applyUrl": "https://jobs.workable.com/view/2qXQkRRPb9YNu2DSjJcMvr/hybrid-co-founder-%26-cto%2C-ai-for-predictable-drug-discovery-and-development-in-boston-at-deep-science-ventures"
         }
       ],
       "salaryMin": 69515,
@@ -31933,30 +31106,30 @@
       "sourceHome": "https://www.adzuna.de"
     },
     {
-      "id": "system-one-engineering-director-174624",
-      "title": "Engineering Director",
-      "company": "System One",
+      "id": "kinross-gold-corporation-director-engineering-e12f05",
+      "title": "Director - Engineering",
+      "company": "Kinross Gold Corporation",
       "seniority": "director",
       "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
+      "countryIso2": "CA",
+      "countryName": "Canada",
       "region": "north-america",
       "remote": false,
       "visa": "unknown",
       "relocation": "unknown",
       "workMode": "hybrid",
-      "roleType": "freelance",
-      "salaryMin": 150000,
-      "salaryMax": 200000,
-      "salaryCurrency": "USD",
+      "roleType": null,
+      "salaryMin": 141500,
+      "salaryMax": 275000,
+      "salaryCurrency": "CAD",
       "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-09-30T02:02:44.000Z",
+      "salarySource": "estimated",
+      "postedAt": "2026-09-29T20:44:55.000Z",
       "source": "adzuna",
       "sources": [
         "adzuna"
       ],
-      "sourceHome": "https://www.adzuna.com"
+      "sourceHome": "https://www.adzuna.ca"
     },
     {
       "id": "gitlab-director-of-engineering-database-excelle-4ef664",
@@ -33121,31 +32294,6 @@
       ]
     },
     {
-      "id": "pinterest-director-of-product-management-advertise-743890",
-      "title": "Director of Product Management, Advertiser Growth",
-      "company": "Pinterest",
-      "seniority": "director",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "no",
-      "workMode": "onsite",
-      "roleType": null,
-      "salaryMin": 228911,
-      "salaryMax": 471286,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-09-17T11:56:17-04:00",
-      "source": "greenhouse",
-      "sources": [
-        "greenhouse"
-      ]
-    },
-    {
       "id": "wpp-senior-product-director-agentic-data-pla-32b0ed",
       "title": "Senior Product Director - Agentic Data Platform",
       "company": "WPP",
@@ -33485,32 +32633,6 @@
       "salaryPeriod": "annual",
       "salarySource": "estimated",
       "postedAt": "2026-09-14T22:10:55.478Z",
-      "source": "workable",
-      "sources": [
-        "workable"
-      ]
-    },
-    {
-      "id": "seated-vp-of-product-e509a8",
-      "title": "VP of Product",
-      "company": "Seated",
-      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/720318/logo",
-      "seniority": "vp",
-      "domain": "product",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "onsite",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-09-14T21:00:30.551Z",
       "source": "workable",
       "sources": [
         "workable"
@@ -34318,32 +33440,6 @@
       ]
     },
     {
-      "id": "pic-wire-cable-engineering-director-9ad01b",
-      "title": "Engineering Director",
-      "company": "PIC Wire & Cable",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-09-04T00:07:35.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "igloo-head-of-engineering-744002",
       "title": "Head of Engineering",
       "company": "Igloo",
@@ -34655,59 +33751,6 @@
       "sourceHome": "https://www.adzuna.sg"
     },
     {
-      "id": "ladish-valves-engineering-director-c68d2a",
-      "title": "Engineering Director",
-      "company": "Ladish Valves",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "permanent",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-08-29T05:00:00.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
-      "id": "anthropic-director-finance-systems-revenue-systems-c9e85a",
-      "title": "Director, Finance Systems - Revenue Systems Engineering",
-      "company": "Anthropic",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "yes",
-      "visaBasis": "posting",
-      "relocation": "unknown",
-      "workMode": "hybrid",
-      "roleType": null,
-      "experienceMin": 12,
-      "salaryMin": 270000,
-      "salaryMax": 315000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-08-29T02:34:37-04:00",
-      "source": "greenhouse",
-      "sources": [
-        "greenhouse"
-      ]
-    },
-    {
       "id": "barclays-vp-engineering-practice-d7dfd8",
       "title": "VP Engineering Practice",
       "company": "Barclays",
@@ -34993,32 +34036,6 @@
       ]
     },
     {
-      "id": "zeta-global-director-analytics-b44da6",
-      "title": "Director, Analytics",
-      "company": "Zeta Global",
-      "seniority": "director",
-      "domain": "data",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": true,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "experienceMin": 10,
-      "salaryMin": 150000,
-      "salaryMax": 165000,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "stated",
-      "postedAt": "2026-08-25T12:21:10-04:00",
-      "source": "greenhouse",
-      "sources": [
-        "greenhouse"
-      ]
-    },
-    {
       "id": "alphasense-director-of-product-search-and-curated-e-585e85",
       "title": "Director of Product, Search and Curated Experiences",
       "company": "AlphaSense",
@@ -35145,32 +34162,6 @@
       "sources": [
         "greenhouse"
       ]
-    },
-    {
-      "id": "gic-private-limited-avp-vp-ai-engineer-technology-group-f9d9e1",
-      "title": "AVP/VP, AI Engineer, Technology Group",
-      "company": "GIC Private Limited",
-      "seniority": "avp",
-      "domain": "technology",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-08-21T15:51:05.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
     },
     {
       "id": "ascendis-pharma-associate-director-product-innovation-f822d2",
@@ -36269,32 +35260,6 @@
       "sourceHome": "https://www.adzuna.sg"
     },
     {
-      "id": "dbs-vp-of-engineering-fintech-trading-equiti-5df801",
-      "title": "VP of Engineering – FinTech Trading (Equities/Crypto)",
-      "company": "DBS",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "SG",
-      "countryName": "Singapore",
-      "region": "southeast-asia",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 200000,
-      "salaryMax": 350000,
-      "salaryCurrency": "SGD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-07-31T01:32:53.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.sg"
-    },
-    {
       "id": "dbs-bank-vp-engineering-lead-equities-brokerage-w-580215",
       "title": "VP, Engineering Lead, (Equities & Brokerage), Wealth Management Technology, Group Technology",
       "company": "DBS Bank",
@@ -36995,6 +35960,32 @@
       "sourceHome": "https://www.adzuna.es"
     },
     {
+      "id": "linkedin-job-wrapping-director-ai-applied-engineering-dae3d1",
+      "title": "Director, AI Applied Engineering",
+      "company": "LinkedIn Job Wrapping",
+      "seniority": "director",
+      "domain": "engineering",
+      "countryIso2": "US",
+      "countryName": "United States",
+      "region": "north-america",
+      "remote": false,
+      "visa": "unknown",
+      "relocation": "unknown",
+      "workMode": "hybrid",
+      "roleType": null,
+      "experienceMin": 8,
+      "salaryMin": 138060,
+      "salaryMax": 220730,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "annual",
+      "salarySource": "estimated",
+      "postedAt": "2026-07-13T05:19:50-04:00",
+      "source": "greenhouse",
+      "sources": [
+        "greenhouse"
+      ]
+    },
+    {
       "id": "goldman-sachs-gbm-systematic-credit-quantitative-engin-930631",
       "title": "GBM - Systematic Credit - Quantitative Engineering - VP - Bengaluru",
       "company": "Goldman Sachs",
@@ -37573,32 +36564,6 @@
       ]
     },
     {
-      "id": "alva-energy-engineering-director-3fea5f",
-      "title": "Engineering Director",
-      "company": "Alva Energy",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": "full-time",
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-06-13T06:13:50.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
-    },
-    {
       "id": "w-executive-s-r-l-chief-technology-officer-rif99392-1e80f9",
       "title": "Chief Technology Officer_RIF99392",
       "company": "W EXECUTIVE S.R.L.",
@@ -38011,32 +36976,6 @@
       ]
     },
     {
-      "id": "indicium-ai-director-forward-deployed-software-engin-973a41",
-      "title": "Director Forward Deployed Software Engineering EMEA",
-      "company": "Indicium AI",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "GB",
-      "countryName": "United Kingdom",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 69515,
-      "salaryMax": 119408,
-      "salaryCurrency": "GBP",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-06-03T10:34:00.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.co.uk"
-    },
-    {
       "id": "anthropic-global-head-of-renewals-product-engineer-c49bb2",
       "title": "Global Head of Renewals, Product & Engineering",
       "company": "Anthropic",
@@ -38408,32 +37347,6 @@
         "adzuna"
       ],
       "sourceHome": "https://www.adzuna.in"
-    },
-    {
-      "id": "all-seasons-engineering-director-95c3d3",
-      "title": "Engineering Director",
-      "company": "All Seasons",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "US",
-      "countryName": "United States",
-      "region": "north-america",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "unspecified",
-      "roleType": null,
-      "salaryMin": 138060,
-      "salaryMax": 220730,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-05-14T01:10:24.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.com"
     },
     {
       "id": "jmt-consultants-vp-of-engineering-5528e9",
@@ -39029,53 +37942,6 @@
       ]
     },
     {
-      "id": "flosum-director-of-software-engineering-belarus-77b4e7",
-      "title": "Director of Software Engineering (Belarus)",
-      "company": "Flosum",
-      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/697984/logo",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "BY",
-      "countryName": "Belarus",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "postedAt": "2026-04-30T15:58:58.576Z",
-      "source": "workable",
-      "sources": [
-        "workable"
-      ]
-    },
-    {
-      "id": "flosum-director-of-software-engineering-belgium-cbc415",
-      "title": "Director of Software Engineering (Belgium)",
-      "company": "Flosum",
-      "companyLogoUrl": "https://workablehr.s3.amazonaws.com/uploads/account/logo/697984/logo",
-      "seniority": "director",
-      "domain": "engineering",
-      "countryIso2": "BE",
-      "countryName": "Belgium",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": null,
-      "salaryMin": 105444,
-      "salaryMax": 105444,
-      "salaryCurrency": "EUR",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-04-30T15:57:38.261Z",
-      "source": "workable",
-      "sources": [
-        "workable"
-      ]
-    },
-    {
       "id": "flosum-director-of-software-engineering-us-4aea19",
       "title": "Director of Software Engineering (US)",
       "company": "Flosum",
@@ -39281,32 +38147,6 @@
       "sources": [
         "greenhouse"
       ]
-    },
-    {
-      "id": "huzzle-vp-of-automation-engineering-980899",
-      "title": "VP of Automation Engineering",
-      "company": "Huzzle",
-      "seniority": "vp",
-      "domain": "engineering",
-      "countryIso2": "PL",
-      "countryName": "Poland",
-      "region": "europe",
-      "remote": false,
-      "visa": "unknown",
-      "relocation": "unknown",
-      "workMode": "remote",
-      "roleType": "full-time",
-      "salaryMin": 240000,
-      "salaryMax": 438000,
-      "salaryCurrency": "PLN",
-      "salaryPeriod": "annual",
-      "salarySource": "estimated",
-      "postedAt": "2026-04-08T02:50:57.000Z",
-      "source": "adzuna",
-      "sources": [
-        "adzuna"
-      ],
-      "sourceHome": "https://www.adzuna.pl"
     },
     {
       "id": "okx-head-of-product-ai-and-agent-2206fa",
