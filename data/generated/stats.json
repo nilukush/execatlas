@@ -1,89 +1,89 @@
 {
   "bySourceQuality": {
     "greenhouse": {
-      "kept": 235,
-      "exclusive": 225,
-      "visaKnown": 51,
-      "salaryStated": 113,
-      "medianPostedAgeDays": 57
+      "kept": 229,
+      "exclusive": 219,
+      "visaKnown": 50,
+      "salaryStated": 111,
+      "medianPostedAgeDays": 58
     },
     "workable": {
-      "kept": 182,
-      "exclusive": 171,
+      "kept": 179,
+      "exclusive": 170,
       "visaKnown": 2,
-      "salaryStated": 16,
-      "medianPostedAgeDays": 36
+      "salaryStated": 14,
+      "medianPostedAgeDays": 33
     },
     "arbeitnow": {
       "kept": 51,
-      "exclusive": 51,
-      "visaKnown": 41,
-      "salaryStated": 2,
-      "medianPostedAgeDays": 2
+      "exclusive": 49,
+      "visaKnown": 42,
+      "salaryStated": 3,
+      "medianPostedAgeDays": 3
     },
     "jobicy": {
-      "kept": 24,
-      "exclusive": 23,
+      "kept": 25,
+      "exclusive": 24,
       "visaKnown": 2,
-      "salaryStated": 21,
-      "medianPostedAgeDays": 6
+      "salaryStated": 22,
+      "medianPostedAgeDays": 5
     },
     "lever": {
       "kept": 6,
       "exclusive": 6,
       "visaKnown": 0,
       "salaryStated": 0,
-      "medianPostedAgeDays": 84
+      "medianPostedAgeDays": 86
     },
     "ashby": {
       "kept": 11,
       "exclusive": 11,
       "visaKnown": 5,
       "salaryStated": 3,
-      "medianPostedAgeDays": 27
+      "medianPostedAgeDays": 28
     },
     "himalayas": {
-      "kept": 377,
-      "exclusive": 370,
-      "visaKnown": 39,
-      "salaryStated": 180,
-      "medianPostedAgeDays": 14
+      "kept": 388,
+      "exclusive": 380,
+      "visaKnown": 40,
+      "salaryStated": 187,
+      "medianPostedAgeDays": 15
     },
     "adzuna": {
-      "kept": 496,
-      "exclusive": 496,
-      "visaKnown": 3,
+      "kept": 511,
+      "exclusive": 511,
+      "visaKnown": 4,
       "salaryStated": 8,
-      "medianPostedAgeDays": 27
+      "medianPostedAgeDays": 29
     }
   },
-  "generatedAt": "2026-12-04T04:25:11.437Z",
-  "total": 1382,
+  "generatedAt": "2026-12-05T12:04:55.366Z",
+  "total": 1400,
   "bySource": {
-    "greenhouse": 235,
-    "workable": 182,
+    "greenhouse": 229,
+    "workable": 179,
     "arbeitnow": 51,
-    "jobicy": 24,
+    "jobicy": 25,
     "lever": 6,
     "ashby": 11,
-    "himalayas": 377,
-    "adzuna": 496
+    "himalayas": 388,
+    "adzuna": 511
   },
   "byRegion": {
-    "europe": 474,
-    "north-america": 617,
-    "southeast-asia": 150,
-    "india": 97,
-    "middle-east": 25,
+    "southeast-asia": 153,
+    "north-america": 624,
+    "europe": 481,
     "remote": 14,
+    "india": 97,
+    "middle-east": 26,
     "north-africa": 5
   },
   "byVisa": {
-    "unknown": 1239,
-    "no": 92,
-    "yes": 51
+    "unknown": 1255,
+    "yes": 52,
+    "no": 93
   },
-  "countries": 37,
+  "countries": 39,
   "carried": {
     "total": 0,
     "bySource": {}
